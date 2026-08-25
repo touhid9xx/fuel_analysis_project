@@ -33,29 +33,28 @@ To build a machine learning pipeline that quantifies and predicts the differenti
 
 ## Tools & Technologies
 
-    Python: Pandas, NumPy, Scikit-learn, Statsmodels, Prophet
-
-    Visualization: Matplotlib, Seaborn, Plotly
-
-    Notebook: Jupyter Notebook in VSCode
-
-    
-
-## Deliverables
-
-    Cleaned and merged dataset (CSV)
-
-    Jupyter Notebook with full EDA and ML pipeline
-
-    Interactive dashboard (Plotly)
-
-    Model performance metrics and insights report
+    Backend: Python Pandas, NumPy, Scikit-learn
+    Frontend: Nextjs, Recharts, Tanstack Query, Tailwindcss
 
 
-## Natural Language questionaire to test output
-    
-    "How has spending changed over time?"
+## 📝 Sample Queries to Test
+    "Show me how oil price changes affect low-income transport spending"
 
-    "What's the correlation between oil prices and spending?"
+    "Compare low and middle-income household spending on food"
 
-    "How do low vs high income households differ?"
+    "What's the impact of oil on utilities spending for middle-income families?"
+
+    "Forecast household spending for 2026 based on oil trends"
+
+    "Show the relationship between oil prices and petrol prices over time"
+
+    "How sensitive is fuel spending to oil price changes for low-income households?"
+
+    "What's the lag between oil price changes and household spending adjustments?"
+
+## Run Command
+   Python server : 
+   main app: python app.py  
+   test: python tests/run_all_tests.py
+
+   Nextjs : npm run dev
